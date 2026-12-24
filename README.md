@@ -133,16 +133,6 @@ me.say_hi()
   <img src="https://streak-stats.demolab.com?user=pallavi-pandey&hide_border=true&background=161B22&ring=8B5CF6&fire=A78BFA&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=A78BFA&sideLabels=C9D1D9&dates=8B949E&stroke=30363D" alt="GitHub streak">
 </p>
 
-<!-- Snake animation: re-enable once the snake workflow has run (needs GitHub Actions).
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pallavi-Pandey/Pallavi-Pandey/output/snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Pallavi-Pandey/Pallavi-Pandey/output/snake.svg">
-    <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/Pallavi-Pandey/Pallavi-Pandey/output/snake.svg">
-  </picture>
-</p>
--->
-
 ---
 
 ## Connect with Me
