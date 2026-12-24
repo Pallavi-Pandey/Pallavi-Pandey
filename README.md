@@ -19,8 +19,6 @@
 
 ## Case File
 
-<img align="right" src="https://github.com/Pallavi-Pandey.png?size=460" width="220" alt="Pallavi's profile picture">
-
 **Subject:** a software developer who builds intelligent, production-ready systems with **Python**, **LLMs**, and **data science**.
 
 - Graduated with a **BS in Data Science and Programming** from **IIT Madras**
@@ -28,8 +26,6 @@
 - Currently going deeper into **deep learning**, **AI systems**, and **scalable architecture**
 - Open to **collaborations, internships, and roles** in AI/ML, data science, and backend/full-stack development
 - Known habit: music on through every long coding session
-
-<br clear="right">
 
 <details>
 <summary><b>Open the dossier (as code)</b></summary>
