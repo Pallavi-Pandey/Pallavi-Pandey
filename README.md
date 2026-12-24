@@ -1,149 +1,144 @@
-<h1 align="center">Hi, I'm Pallavi Pandey 
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35">
-</h1>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:5B21B6,100:A855F7&height=200&section=header&text=Hi,%20I%27m%20Pallavi%20Pandey&fontSize=46&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Building%20intelligent%20systems%20with%20Python%20and%20LLMs&descSize=18&descAlignY=60" alt="Hi, I'm Pallavi Pandey" width="100%">
+</p>
 
 <p align="center">
   <a href="https://github.com/DenverCoder1/readme-typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Time+New+Roman&color=9D7DFF&size=25&center=true&vCenter=true&width=600&height=100&lines=Software+Developer;Data+Science+Enthusiast;Machine+Learning+%26+Deep+Learning+Explorer;BS+Data+Science+Student+%40+IIT+Madras;Open+Source+Contributor;Python+%7C+LLMs+%7C+Scalable+Systems">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=3000&pause=800&color=9D7DFF&center=true&vCenter=true&width=600&height=60&lines=Software+Developer;AI+%2F+ML+Engineer;IIT+Madras+Data+Science+Graduate;Python+%7C+LLMs+%7C+Scalable+Systems;Open+Source+Contributor" alt="Typing SVG">
   </a>
 </p>
 
-<br>
-
-<p align="center"> 
-  <img src="https://komarev.com/ghpvc/?username=pallavi-pandey&label=Profile%20views&color=8B5CF6&style=plastic" alt="pallavi-pandey" height="25px" width="160px"/> 
+<p align="center">
+  <a href="https://pallavipandey.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/pallavi181/"><img src="https://img.shields.io/badge/LinkedIn-6D28D9?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:pallavipandey181@gmail.com"><img src="https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <img src="https://komarev.com/ghpvc/?username=pallavi-pandey&label=Profile%20views&color=8B5CF6&style=for-the-badge" alt="Profile views">
 </p>
 
 ---
 
-## <picture>
-  <img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width="50px">
-</picture> About Me
+## <img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width="32" align="center"> About Me
 
 <picture>
   <img align="right" src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Right_Side.gif?raw=true" width="250px">
 </picture>
 
-- Graduated with a **Bachelor of Science in Data Science and Programming** from **Indian Institute of Technology Madras (IIT Madras)**  
-- Passionate about building intelligent systems using **Python**, **Large Language Models (LLMs)**, and **Data Science**  
-- Experienced in **Software Development**, **Machine Learning**, and **Full-Stack Application Development**, with a focus on real-world problem solving  
-- Currently deepening expertise in **Deep Learning**, **AI systems**, and designing **scalable, production-grade applications**  
-- Open to collaborations, internships, and projects in **AI/ML**, **Data Science**, and **backend/full-stack development**  
-- Strong interest in translating data into actionable insights and building impactful tech solutions  
-- Fun fact: Music is my go-to for staying focused during long coding sessions  
-- Reach me at: **[pallavipandey181@gmail.com](mailto:pallavipandey181@gmail.com)**
+I'm a software developer who builds intelligent, production-ready systems with **Python**, **LLMs**, and **data science**.
 
-<br>
+- Graduated with a **BS in Data Science and Programming** from **IIT Madras**
+- Build across the stack: **ML models**, **AI agents**, **backend APIs**, and **full-stack web apps**
+- Currently going deeper into **deep learning**, **AI systems**, and **scalable architecture**
+- Open to **collaborations, internships, and roles** in AI/ML, data science, and backend/full-stack development
+- Fun fact: music keeps me focused through long coding sessions
 
----
+<br clear="right">
 
-## My Skills
+<details>
+<summary><b>About me, as code</b></summary>
 
-### <picture>
-  <img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Programming_Languages.gif?raw=true" width="50px">
-</picture> Programming Languages
+```python
+class PallaviPandey:
+    def __init__(self):
+        self.role = "Software Developer"
+        self.education = "BS in Data Science and Programming, IIT Madras"
+        self.languages = ["Python", "JavaScript", "SQL"]
+        self.focus = ["LLMs & AI agents", "Deep learning", "Scalable backends"]
+        self.recently_built = "A real-time AI voice agent for a call center"
+        self.open_to = ["Collaborations", "Internships", "AI/ML roles"]
+        self.soundtrack = "Music, always"
 
-<p align="center"> 
-  <img src="https://img.shields.io/badge/Python-%239D7DFF.svg?style=plastic&logo=python&logoColor=white">
-  <img src="https://img.shields.io/badge/JavaScript-%23FCD34D.svg?style=plastic&logo=javascript&logoColor=black">
-  <img src="https://img.shields.io/badge/HTML5-%23D946EF.svg?style=plastic&logo=html5&logoColor=white">
-  <img src="https://img.shields.io/badge/CSS3-%236B21A8.svg?style=plastic&logo=css3&logoColor=white">
-  <img src="https://img.shields.io/badge/SQL-%238B5CF6.svg?style=plastic&logo=sqlite&logoColor=white">
-</p>
+    def say_hi(self):
+        print("Thanks for stopping by! Let's build something together.")
 
----
 
-### <picture>
-  <img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Front_End.gif?raw=true" width="50px">
-</picture> Libraries, Frameworks & Tools
+me = PallaviPandey()
+me.say_hi()
+```
 
-<p align="center"> 
-  <img src="https://img.shields.io/badge/NumPy-%235B21B6.svg?style=plastic&logo=numpy&logoColor=white">
-  <img src="https://img.shields.io/badge/Pandas-%237C3AED.svg?style=plastic&logo=pandas&logoColor=white">
-  <img src="https://img.shields.io/badge/Streamlit-%23C084FC.svg?style=plastic&logo=streamlit&logoColor=white">
-  <img src="https://img.shields.io/badge/Flask-%234B5563.svg?style=plastic&logo=flask&logoColor=white">
-  <img src="https://img.shields.io/badge/Django-%236B7280.svg?style=plastic&logo=django&logoColor=white">
-  <img src="https://img.shields.io/badge/React-%2385A2F8.svg?style=plastic&logo=react&logoColor=white">
-  <img src="https://img.shields.io/badge/Vue.js-%2395BBF2.svg?style=plastic&logo=vue.js&logoColor=white">
-  <img src="https://img.shields.io/badge/PostgreSQL-%238B5CF6.svg?style=plastic&logo=postgresql&logoColor=white">
-  <img src="https://img.shields.io/badge/SQLite-%235D3FD3.svg?style=plastic&logo=sqlite&logoColor=white">
-</p>
+</details>
 
 ---
 
-### <picture>
-  <img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Software_Tools.gif?raw=true" width="50px">
-</picture> Tools & IDEs
+## Tech Stack
+
+### <img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Programming_Languages.gif?raw=true" width="32" align="center"> Languages
 
 <p align="center">
-  <img src="https://img.shields.io/badge/VS%20Code-%237C3AED.svg?style=plastic&logo=visual-studio-code&logoColor=white">
-  <img src="https://img.shields.io/badge/Jupyter-%23FBBF24.svg?style=plastic&logo=jupyter&logoColor=white">
-  <img src="https://img.shields.io/badge/GitHub-%238B5CF6.svg?style=plastic&logo=github&logoColor=white">
-  <img src="https://img.shields.io/badge/Heroku-%239D7DFF.svg?style=plastic&logo=heroku&logoColor=white">
-  <img src="https://img.shields.io/badge/Postman-%23A855F7.svg?style=plastic&logo=postman&logoColor=white">
+  <img src="https://img.shields.io/badge/Python-%235B21B6.svg?style=plastic&logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/JavaScript-%236D28D9.svg?style=plastic&logo=javascript&logoColor=white">
+  <img src="https://img.shields.io/badge/SQL-%237C3AED.svg?style=plastic&logo=sqlite&logoColor=white">
+  <img src="https://img.shields.io/badge/HTML5-%238B5CF6.svg?style=plastic&logo=html5&logoColor=white">
+  <img src="https://img.shields.io/badge/CSS3-%239D7DFF.svg?style=plastic&logo=css3&logoColor=white">
 </p>
 
-<br>
+### <img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Front_End.gif?raw=true" width="32" align="center"> AI, ML & Data
+
+<p align="center">
+  <img src="https://img.shields.io/badge/TensorFlow-%23A855F7.svg?style=plastic&logo=tensorflow&logoColor=white">
+  <img src="https://img.shields.io/badge/NumPy-%235B21B6.svg?style=plastic&logo=numpy&logoColor=white">
+  <img src="https://img.shields.io/badge/Pandas-%236D28D9.svg?style=plastic&logo=pandas&logoColor=white">
+  <img src="https://img.shields.io/badge/Matplotlib-%237C3AED.svg?style=plastic&logo=plotly&logoColor=white">
+  <img src="https://img.shields.io/badge/LLMs%20%26%20RAG-%238B5CF6.svg?style=plastic&logo=openai&logoColor=white">
+  <img src="https://img.shields.io/badge/Streamlit-%239D7DFF.svg?style=plastic&logo=streamlit&logoColor=white">
+</p>
+
+### <img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/Software_Tools.gif?raw=true" width="32" align="center"> Web, Databases & Tools
+
+<p align="center">
+  <img src="https://img.shields.io/badge/FastAPI-%23A855F7.svg?style=plastic&logo=fastapi&logoColor=white">
+  <img src="https://img.shields.io/badge/Flask-%235B21B6.svg?style=plastic&logo=flask&logoColor=white">
+  <img src="https://img.shields.io/badge/Django-%236D28D9.svg?style=plastic&logo=django&logoColor=white">
+  <img src="https://img.shields.io/badge/Node.js-%237C3AED.svg?style=plastic&logo=node.js&logoColor=white">
+  <img src="https://img.shields.io/badge/Express-%238B5CF6.svg?style=plastic&logo=express&logoColor=white">
+  <img src="https://img.shields.io/badge/React-%239D7DFF.svg?style=plastic&logo=react&logoColor=white">
+  <img src="https://img.shields.io/badge/Vue.js-%23A855F7.svg?style=plastic&logo=vue.js&logoColor=white">
+  <br>
+  <img src="https://img.shields.io/badge/PostgreSQL-%235B21B6.svg?style=plastic&logo=postgresql&logoColor=white">
+  <img src="https://img.shields.io/badge/MongoDB-%236D28D9.svg?style=plastic&logo=mongodb&logoColor=white">
+  <img src="https://img.shields.io/badge/SQLite-%237C3AED.svg?style=plastic&logo=sqlite&logoColor=white">
+  <img src="https://img.shields.io/badge/Git-%238B5CF6.svg?style=plastic&logo=git&logoColor=white">
+  <img src="https://img.shields.io/badge/Jupyter-%239D7DFF.svg?style=plastic&logo=jupyter&logoColor=white">
+  <img src="https://img.shields.io/badge/Postman-%23A855F7.svg?style=plastic&logo=postman&logoColor=white">
+  <img src="https://img.shields.io/badge/Heroku-%235B21B6.svg?style=plastic&logo=heroku&logoColor=white">
+</p>
 
 ---
 
 ## Featured Projects
 
-### [AI Voice Assistant](https://github.com/Pallavi-Pandey/ai-voice-assistant)
-> A real-time AI voice agent for an auto service call center — handles VIN lookups, customer profile creation, and call routing entirely by voice.  
-**Tech Stack:** Python, LiveKit, Groq (Whisper STT + Llama 3.3 LLM), ElevenLabs TTS, SQLite
+| Project | What it does | Tech |
+| --- | --- | --- |
+| **[AI Voice Assistant](https://github.com/Pallavi-Pandey/ai-voice-assistant)** | Real-time voice agent for an auto service call center: VIN lookups, customer profile creation, and call routing, all by voice | Python, LiveKit, Groq (Whisper + Llama 3.3), ElevenLabs, SQLite |
+| **[AI Healthcare System](https://github.com/Pallavi-Pandey/ai-healthcare)** | Multimodal clinical AI pipeline for automated medical reports and speech-to-text diagnostics | Python, FastAPI, RAG, NLP |
+| **[MERN Booking App](https://github.com/Pallavi-Pandey/Booking-mern)** | Full-stack hotel booking platform with secure auth and interactive dashboards | MongoDB, Express, React, Node.js |
+| **[Stock Price Analyzer](https://github.com/Pallavi-Pandey/lstm-stock-prediction)** | Explores and forecasts stock market trends with LSTM models | Python, TensorFlow, Pandas, Matplotlib |
+| **[E-Commerce Platform](https://github.com/Pallavi-Pandey/unique-mart-ecommerce)** | Online store with payment workflows and sales forecasting | Flask, Vue.js, SQLAlchemy |
+| **[Music Streaming App](https://github.com/Pallavi-Pandey/musicstan-app)** | Music streaming platform with user accounts and a dynamic UI | Flask, JavaScript, HTML, CSS |
 
-### [MERN Booking Application](https://github.com/Pallavi-Pandey/Booking-mern)
-> A comprehensive full-stack hotel booking platform with secure authentication and interactive dashboards.  
-**Tech Stack:** MongoDB, Express, React, Node.js
-
-### [AI Healthcare System](https://github.com/Pallavi-Pandey/ai-healthcare)
-> Multimodal clinical AI pipeline for automated medical reporting and speech-to-text diagnostics.  
-**Tech Stack:** Python, FastAPI, RAG, NLP
-
-### [Music Streaming Application](https://github.com/Pallavi-Pandey/musicstan-app)
-> A full-featured music streaming platform with user authentication and a dynamic UI.  
-**Tech Stack:** Flask, JavaScript, HTML, CSS
-
-### [Stock Price Analyzer](https://github.com/Pallavi-Pandey/lstm-stock-prediction)
-> Advanced data analysis and visualization tool for exploring stock market trends using LSTM models.  
-**Tech Stack:** Python, Pandas, Matplotlib, TensorFlow
-
-### [E-Commerce Platform](https://github.com/Pallavi-Pandey/unique-mart-ecommerce)
-> An interactive e-commerce web application with integrated payment workflows and sales forecasting.  
-**Tech Stack:** Flask, Vue.js, SQLAlchemy
+<p align="center">
+  <a href="https://github.com/Pallavi-Pandey?tab=repositories"><b>Browse all 87+ repositories →</b></a><br>
+  <sub>Every repo is consistently named and documented with an overview and setup guide.</sub>
+</p>
 
 ---
 
-## Technical Portfolio: 87 Organized Repositories
-
-I recently completed a massive reorganization of my GitHub workspace. All **87+ repositories** are now:
-- ✅ **Standardized**: Consistently named using `kebab-case` for professional organization.
-- ✅ **Documented**: 100% README coverage with technical overviews and setup guides.
-- ✅ **Synchronized**: All projects are fully up-to-date and live on GitHub.
-
-**Explore the full catalog:**  
-[View all repositories](https://github.com/Pallavi-Pandey?tab=repositories)
-
----
-
-## Achievements & GitHub Stats
+## GitHub Stats
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=pallavi-pandey&theme=onedark&no-frame=true&row=1&column=7" />
+  <img src="https://github-readme-stats.vercel.app/api?username=pallavi-pandey&show_icons=true&bg_color=1E1B2E&title_color=C4B5FD&text_color=E9E4FF&icon_color=A855F7&ring_color=8B5CF6&hide_border=true" height="170" alt="GitHub stats">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pallavi-pandey&layout=compact&bg_color=1E1B2E&title_color=C4B5FD&text_color=E9E4FF&hide_border=true" height="170" alt="Top languages">
 </p>
 
-### GitHub Stats
-
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=pallavi-pandey&show_icons=true&theme=radical" height="200px"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pallavi-pandey&layout=compact&theme=radical" height="200px"/>
+  <img src="https://streak-stats.demolab.com?user=pallavi-pandey&hide_border=true&background=1E1B2E&ring=8B5CF6&fire=A855F7&currStreakNum=C4B5FD&sideNums=C4B5FD&currStreakLabel=A855F7&sideLabels=E9E4FF&dates=9D8FCC&stroke=3B2A6B" alt="GitHub streak">
 </p>
 
-### GitHub Streak
-
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=pallavi-pandey&theme=purple-dark" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pallavi-Pandey/Pallavi-Pandey/output/snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Pallavi-Pandey/Pallavi-Pandey/output/snake.svg">
+    <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/Pallavi-Pandey/Pallavi-Pandey/output/snake.svg">
+  </picture>
 </p>
 
 ---
@@ -151,41 +146,23 @@ I recently completed a massive reorganization of my GitHub workspace. All **87+ 
 ## Connect with Me
 
 <p align="center">
-  <a href="mailto:pallavipandey181@gmail.com">
-    <img src="https://skillicons.dev/icons?i=gmail" height="45" />
-  </a>
+  <a href="mailto:pallavipandey181@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="45" alt="Email"></a>
   &nbsp;&nbsp;
-  <a href="https://github.com/pallavi-pandey">
-    <img src="https://skillicons.dev/icons?i=github" height="45" />
-  </a>
+  <a href="https://github.com/pallavi-pandey"><img src="https://skillicons.dev/icons?i=github" height="45" alt="GitHub"></a>
   &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/pallavi181/">
-    <img src="https://skillicons.dev/icons?i=linkedin" height="45" />
-  </a>
+  <a href="https://www.linkedin.com/in/pallavi181/"><img src="https://skillicons.dev/icons?i=linkedin" height="45" alt="LinkedIn"></a>
   &nbsp;&nbsp;
-  <a href="https://x.com/pallavipp_023">
-    <img src="./x.svg" height="45" />
-  </a>
+  <a href="https://x.com/pallavipp_023"><img src="./x.svg" height="45" alt="X"></a>
   &nbsp;&nbsp;
-  <a href="https://www.kaggle.com/pallavi023">
-    <img src="./kaggle.svg" height="45" />
-  </a>
+  <a href="https://www.kaggle.com/pallavi023"><img src="./kaggle.svg" height="45" alt="Kaggle"></a>
   &nbsp;&nbsp;
-  <a href="https://pallavipandey.vercel.app/">
-    <img src="./icon.svg" height="45" />
-  </a>
+  <a href="https://pallavipandey.vercel.app/"><img src="./icon.svg" height="45" alt="Portfolio"></a>
 </p>
 
----
-
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=purple" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dracula" alt="Quote">
 </p>
 
----
-
-## GitHub Contribution Activity
-
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=pallavi-pandey&bg_color=0d1117&color=bd93f9&line=8be9fd&point=ff79c6&area=true&hide_border=true" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:5B21B6,100:A855F7&height=120&section=footer" width="100%" alt="">
 </p>
