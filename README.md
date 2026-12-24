@@ -59,46 +59,68 @@ me.say_hi()
 
 ## Tools of the Trade
 
-**Languages**
+<sub><i>Everything recovered from the scene, catalogued and tagged.</i></sub>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-262626?style=flat-square&logo=python&logoColor=E6E6E6">
-  <img src="https://img.shields.io/badge/JavaScript-262626?style=flat-square&logo=javascript&logoColor=E6E6E6">
-  <img src="https://img.shields.io/badge/SQL-262626?style=flat-square&logo=sqlite&logoColor=E6E6E6">
-  <img src="https://img.shields.io/badge/HTML5-262626?style=flat-square&logo=html5&logoColor=E6E6E6">
-  <img src="https://img.shields.io/badge/CSS3-262626?style=flat-square&logo=css3&logoColor=E6E6E6">
-</p>
-
-**AI, ML & Data**
-
-<p align="center">
-  <img src="https://img.shields.io/badge/TensorFlow-262626?style=flat-square&logo=tensorflow&logoColor=E6E6E6">
-  <img src="https://img.shields.io/badge/NumPy-262626?style=flat-square&logo=numpy&logoColor=E6E6E6">
-  <img src="https://img.shields.io/badge/Pandas-262626?style=flat-square&logo=pandas&logoColor=E6E6E6">
-  <img src="https://img.shields.io/badge/Matplotlib-262626?style=flat-square&logo=plotly&logoColor=E6E6E6">
-  <img src="https://img.shields.io/badge/LLMs%20%26%20RAG-262626?style=flat-square&logo=openai&logoColor=E6E6E6">
-  <img src="https://img.shields.io/badge/Streamlit-262626?style=flat-square&logo=streamlit&logoColor=E6E6E6">
-</p>
-
-**Web, Databases & Tools**
-
-<p align="center">
-  <img src="https://img.shields.io/badge/FastAPI-262626?style=flat-square&logo=fastapi&logoColor=E6E6E6">
-  <img src="https://img.shields.io/badge/Flask-262626?style=flat-square&logo=flask&logoColor=E6E6E6">
-  <img src="https://img.shields.io/badge/Django-262626?style=flat-square&logo=django&logoColor=E6E6E6">
-  <img src="https://img.shields.io/badge/Node.js-262626?style=flat-square&logo=node.js&logoColor=E6E6E6">
-  <img src="https://img.shields.io/badge/Express-262626?style=flat-square&logo=express&logoColor=E6E6E6">
-  <img src="https://img.shields.io/badge/React-262626?style=flat-square&logo=react&logoColor=E6E6E6">
-  <img src="https://img.shields.io/badge/Vue.js-262626?style=flat-square&logo=vue.js&logoColor=E6E6E6">
-  <br>
-  <img src="https://img.shields.io/badge/PostgreSQL-262626?style=flat-square&logo=postgresql&logoColor=E6E6E6">
-  <img src="https://img.shields.io/badge/MongoDB-262626?style=flat-square&logo=mongodb&logoColor=E6E6E6">
-  <img src="https://img.shields.io/badge/SQLite-262626?style=flat-square&logo=sqlite&logoColor=E6E6E6">
-  <img src="https://img.shields.io/badge/Git-262626?style=flat-square&logo=git&logoColor=E6E6E6">
-  <img src="https://img.shields.io/badge/Jupyter-262626?style=flat-square&logo=jupyter&logoColor=E6E6E6">
-  <img src="https://img.shields.io/badge/Postman-262626?style=flat-square&logo=postman&logoColor=E6E6E6">
-  <img src="https://img.shields.io/badge/Heroku-262626?style=flat-square&logo=heroku&logoColor=E6E6E6">
-</p>
+<table>
+  <tr>
+    <td width="170"><sub><code>EXHIBIT A</code></sub><br><b>Languages</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Python-262626?style=for-the-badge&logo=python&logoColor=E6E6E6" alt="Python">
+      <img src="https://img.shields.io/badge/JavaScript-262626?style=for-the-badge&logo=javascript&logoColor=E6E6E6" alt="JavaScript">
+      <img src="https://img.shields.io/badge/SQL-262626?style=for-the-badge&logo=sqlite&logoColor=E6E6E6" alt="SQL">
+      <img src="https://img.shields.io/badge/HTML5-262626?style=for-the-badge&logo=html5&logoColor=E6E6E6" alt="HTML5">
+      <img src="https://img.shields.io/badge/CSS-262626?style=for-the-badge&logo=css&logoColor=E6E6E6" alt="CSS">
+    </td>
+  </tr>
+  <tr>
+    <td width="170"><sub><code>EXHIBIT B</code></sub><br><b>AI &amp; ML</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/TensorFlow-262626?style=for-the-badge&logo=tensorflow&logoColor=E6E6E6" alt="TensorFlow">
+      <img src="https://img.shields.io/badge/LLMs%20%26%20RAG-262626?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI0U2RTZFNiIgZD0iTTEyIDFsMi42IDguNEwyMyAxMmwtOC40IDIuNkwxMiAyM2wtMi42LTguNEwxIDEybDguNC0yLjZ6Ii8%2BPC9zdmc%2B&logoColor=E6E6E6" alt="LLMs & RAG">
+      <img src="https://img.shields.io/badge/LiveKit-262626?style=for-the-badge&logo=livekit&logoColor=E6E6E6" alt="LiveKit">
+      <img src="https://img.shields.io/badge/ElevenLabs-262626?style=for-the-badge&logo=elevenlabs&logoColor=E6E6E6" alt="ElevenLabs">
+      <img src="https://img.shields.io/badge/Streamlit-262626?style=for-the-badge&logo=streamlit&logoColor=E6E6E6" alt="Streamlit">
+    </td>
+  </tr>
+  <tr>
+    <td width="170"><sub><code>EXHIBIT C</code></sub><br><b>Data</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/NumPy-262626?style=for-the-badge&logo=numpy&logoColor=E6E6E6" alt="NumPy">
+      <img src="https://img.shields.io/badge/Pandas-262626?style=for-the-badge&logo=pandas&logoColor=E6E6E6" alt="Pandas">
+      <img src="https://img.shields.io/badge/Matplotlib-262626?style=for-the-badge&logo=plotly&logoColor=E6E6E6" alt="Matplotlib">
+      <img src="https://img.shields.io/badge/Jupyter-262626?style=for-the-badge&logo=jupyter&logoColor=E6E6E6" alt="Jupyter">
+    </td>
+  </tr>
+  <tr>
+    <td width="170"><sub><code>EXHIBIT D</code></sub><br><b>Backend &amp; Web</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/FastAPI-262626?style=for-the-badge&logo=fastapi&logoColor=E6E6E6" alt="FastAPI">
+      <img src="https://img.shields.io/badge/Flask-262626?style=for-the-badge&logo=flask&logoColor=E6E6E6" alt="Flask">
+      <img src="https://img.shields.io/badge/Django-262626?style=for-the-badge&logo=django&logoColor=E6E6E6" alt="Django">
+      <img src="https://img.shields.io/badge/Node.js-262626?style=for-the-badge&logo=node.js&logoColor=E6E6E6" alt="Node.js">
+      <img src="https://img.shields.io/badge/Express-262626?style=for-the-badge&logo=express&logoColor=E6E6E6" alt="Express">
+      <img src="https://img.shields.io/badge/React-262626?style=for-the-badge&logo=react&logoColor=E6E6E6" alt="React">
+      <img src="https://img.shields.io/badge/Vue.js-262626?style=for-the-badge&logo=vue.js&logoColor=E6E6E6" alt="Vue.js">
+    </td>
+  </tr>
+  <tr>
+    <td width="170"><sub><code>EXHIBIT E</code></sub><br><b>Databases</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/PostgreSQL-262626?style=for-the-badge&logo=postgresql&logoColor=E6E6E6" alt="PostgreSQL">
+      <img src="https://img.shields.io/badge/MongoDB-262626?style=for-the-badge&logo=mongodb&logoColor=E6E6E6" alt="MongoDB">
+      <img src="https://img.shields.io/badge/SQLite-262626?style=for-the-badge&logo=sqlite&logoColor=E6E6E6" alt="SQLite">
+      <img src="https://img.shields.io/badge/SQLAlchemy-262626?style=for-the-badge&logo=sqlalchemy&logoColor=E6E6E6" alt="SQLAlchemy">
+    </td>
+  </tr>
+  <tr>
+    <td width="170"><sub><code>EXHIBIT F</code></sub><br><b>Tools &amp; Deploy</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Git-262626?style=for-the-badge&logo=git&logoColor=E6E6E6" alt="Git">
+      <img src="https://img.shields.io/badge/Postman-262626?style=for-the-badge&logo=postman&logoColor=E6E6E6" alt="Postman">
+      <img src="https://img.shields.io/badge/Heroku-262626?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI0U2RTZFNiIgZD0iTTYuNSAyMGE1LjUgNS41IDAgMCAxLS45LTEwLjkzQTcgNyAwIDAgMSAxOS4zIDguNiA1LjcgNS43IDAgMCAxIDE4LjUgMjB6Ii8%2BPC9zdmc%2B&logoColor=E6E6E6" alt="Heroku">
+    </td>
+  </tr>
+</table>
 
 ---
 
